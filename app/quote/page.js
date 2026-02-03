@@ -160,7 +160,7 @@ export default function QuotePage() {
                 <p>Accident, hail, flood damage accepted.</p>
               </article>
             </div>
-            <div className="inline-actions" style={{ marginTop: "2rem", justifyContent: "center" }}>
+            <div className="inline-actions inline-actions-centered">
               <Link className="btn btn-secondary" href="/vehicles-we-buy">
                 View All Vehicles We Buy
               </Link>

@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
+import { useEffect, useState } from "react";
 
 const navLinks = [
   { href: "/how-it-works", label: "How It Works" },
@@ -17,6 +17,28 @@ export default function Header() {
     setNavOpen(false);
   };
 
+  useEffect(() => {
+    if (!navOpen) return undefined;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [navOpen]);
+
+  useEffect(() => {
+    if (!navOpen) return undefined;
+
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") setNavOpen(false);
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [navOpen]);
+
   return (
     <header className="site-header">
       <div className="container header-inner">
@@ -30,6 +52,15 @@ export default function Header() {
               {link.label}
             </Link>
           ))}
+
+          <div className="nav-mobile-actions">
+            <Link className="btn btn-primary" href="/quote" onClick={handleLinkClick}>
+              Get Instant Offer
+            </Link>
+            <a className="btn btn-outline" href="tel:0481438444" onClick={handleLinkClick}>
+              Call 0481 438 444
+            </a>
+          </div>
         </nav>
 
         <div className="header-cta">
@@ -37,7 +68,7 @@ export default function Header() {
             0481 438 444
           </a>
           <Link className="btn btn-primary" href="/quote">
-            Get Quote
+            Get Offer
           </Link>
           <button
             className="nav-toggle"

@@ -14,13 +14,13 @@ export default function CashForCarsBrisbane() {
             Ipswich, Logan, and Redlands regions.
           </p>
           <div className="inline-actions">
-            <a className="btn btn-primary" href="/#quote">
+            <a className="btn btn-primary" href="/quote">
               Get Instant Offer
             </a>
             <Link className="btn btn-outline" href="/areas">
               View Service Areas
             </Link>
-            <a className="btn btn-ghost" href="/#faq">
+            <a className="btn btn-ghost" href="/faq">
               Read FAQs
             </a>
           </div>

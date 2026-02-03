@@ -135,7 +135,7 @@ export default function ServiceAreaPage({ params }) {
               across South East Queensland.
             </p>
             <div className="inline-actions">
-              <a className="btn btn-primary" href="/#quote">
+              <a className="btn btn-primary" href="/quote">
                 Get Instant Offer
               </a>
               <a className="btn btn-outline" href="tel:0481438444">
@@ -166,7 +166,7 @@ export default function ServiceAreaPage({ params }) {
                 Get a free instant offer for your car. We offer same-day pickup
                 and instant payment in {area.name} and surrounding suburbs.
               </p>
-              <a className="btn btn-dark" href="/#quote">
+              <a className="btn btn-dark" href="/quote">
                 Get Instant Offer
               </a>
               <p className="form-note">

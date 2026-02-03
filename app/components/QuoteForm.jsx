@@ -55,15 +55,34 @@ export default function QuoteForm() {
     <form className="quote-form" ref={formRef} onSubmit={handleSubmit}>
       <label>
         Full Name
-        <input type="text" name="name" placeholder="Your name" required />
+        <input
+          type="text"
+          name="name"
+          placeholder="Your name"
+          autoComplete="name"
+          required
+        />
       </label>
       <label>
         Phone Number
-        <input type="tel" name="phone" placeholder="04xx xxx xxx" required />
+        <input
+          type="tel"
+          name="phone"
+          placeholder="04xx xxx xxx"
+          inputMode="tel"
+          autoComplete="tel"
+          required
+        />
       </label>
       <label>
         Suburb
-        <input type="text" name="suburb" placeholder="Your suburb" required />
+        <input
+          type="text"
+          name="suburb"
+          placeholder="Your suburb"
+          autoComplete="address-level2"
+          required
+        />
       </label>
       <label>
         Vehicle Details
@@ -71,6 +90,7 @@ export default function QuoteForm() {
           name="vehicle"
           rows="3"
           placeholder="Year, make, model, condition"
+          autoComplete="off"
           required
         ></textarea>
       </label>

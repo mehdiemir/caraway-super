@@ -14,6 +14,7 @@ export default function Hero() {
         priority
         quality={75}
         sizes="100vw"
+        className="hero-bg"
         style={{ objectFit: "cover", objectPosition: "center" }}
         aria-hidden="true"
       />
