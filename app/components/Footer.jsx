@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Footer() {
   const year = new Date().getFullYear();
 
@@ -5,7 +7,15 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <h3>CARAWAY</h3>
+          <div className="footer-logo">
+            <Image
+              src="/logo.svg"
+              alt="CARAWAY"
+              width={140}
+              height={35}
+              style={{ filter: 'brightness(0) invert(1)' }}
+            />
+          </div>
           <p>
             CARAWAY is a cash for cars service based in Runcorn, QLD. We buy
             vehicles in any condition with free towing and same-day pickup
@@ -29,19 +39,19 @@ export default function Footer() {
           <h4>Quick Links</h4>
           <ul>
             <li>
-              <a href="/#how">How Cash for Cars Works</a>
+              <a href="/how-it-works">How Cash for Cars Works</a>
             </li>
             <li>
-              <a href="/#services">Vehicles We Buy</a>
+              <a href="/vehicles-we-buy">Vehicles We Buy</a>
             </li>
             <li>
               <a href="/areas">Service Areas</a>
             </li>
             <li>
-              <a href="/#faq">Cash for Cars FAQ</a>
+              <a href="/faq">Cash for Cars FAQ</a>
             </li>
             <li>
-              <a href="/#quote">Get Instant Offer</a>
+              <a href="/quote">Get Instant Offer</a>
             </li>
           </ul>
         </div>

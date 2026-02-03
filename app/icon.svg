@@ -1,9 +1,23 @@
 <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="256" height="256" rx="64" fill="#081F45" />
-  <rect x="44" y="104" width="168" height="56" rx="20" fill="#FFCC47" />
-  <rect x="72" y="76" width="112" height="44" rx="18" fill="#FFCC47" />
-  <circle cx="88" cy="176" r="20" fill="#FFFFFF" />
-  <circle cx="168" cy="176" r="20" fill="#FFFFFF" />
-  <circle cx="88" cy="176" r="8" fill="#081F45" />
-  <circle cx="168" cy="176" r="8" fill="#081F45" />
+  <!-- Background -->
+  <rect width="256" height="256" rx="64" fill="#8B1538"/>
+
+  <!-- Stylized C letter made from car silhouette -->
+  <g transform="translate(40, 48)">
+    <!-- Car body forming a C shape -->
+    <path d="M88 80C88 35.8172 131.817 0 176 0C180.418 0 184 3.58172 184 8V24C184 28.4183 180.418 32 176 32C149.49 32 128 53.49 128 80C128 106.51 149.49 128 176 128C180.418 128 184 131.582 184 136V152C184 156.418 180.418 160 176 160C131.817 160 88 124.183 88 80Z" fill="#ffffff"/>
+
+    <!-- Inner car detail -->
+    <rect x="0" y="88" width="100" height="40" rx="12" fill="#ffffff"/>
+    <rect x="20" y="64" width="60" height="32" rx="10" fill="#ffffff"/>
+
+    <!-- Wheels -->
+    <circle cx="28" cy="128" r="16" fill="#1a0a0f"/>
+    <circle cx="72" cy="128" r="16" fill="#1a0a0f"/>
+    <circle cx="28" cy="128" r="6" fill="#8B1538"/>
+    <circle cx="72" cy="128" r="6" fill="#8B1538"/>
+
+    <!-- Arrow showing movement -->
+    <path d="M100 108L120 108M120 108L110 98M120 108L110 118" stroke="#F5F0E8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>
