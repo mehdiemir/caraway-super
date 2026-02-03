@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SiteLayout from "../components/SiteLayout";
+import { vehicleTypes } from "../data/vehicleTypes";
 
 export const metadata = {
   title: "Vehicles We Buy | Cash for Cars, Utes, 4WDs & Trucks | CARAWAY",
@@ -60,51 +61,18 @@ export default function VehiclesWeBuyPage() {
                 registration status.
               </p>
             </div>
-            <div className="cards">
-              <article>
-                <h3>Old & Unwanted Cars</h3>
-                <p>
-                  Turn your unused car into cash. We buy all makes and models,
-                  from sedans to hatchbacks. Japanese, European, American, or
-                  Australian - we buy them all.
-                </p>
-              </article>
-              <article>
-                <h3>Damaged Cars</h3>
-                <p>
-                  Body damage, hail damage, flood damage, or mechanical issues.
-                  We still buy it. Don't spend money on repairs - sell it to us
-                  as-is.
-                </p>
-              </article>
-              <article>
-                <h3>Scrap & Non-Running Cars</h3>
-                <p>
-                  No rego or non-running? No problem. We tow it away for free
-                  and pay you cash on the spot.
-                </p>
-              </article>
-              <article>
-                <h3>4WDs & SUVs</h3>
-                <p>
-                  Land Cruisers, Patrols, Hiluxes, Rangers, and more. We pay
-                  competitive prices for 4WDs in any condition.
-                </p>
-              </article>
-              <article>
-                <h3>Utes & Vans</h3>
-                <p>
-                  Personal or commercial utes and vans accepted. Work vehicles,
-                  tradies' utes, delivery vans - we buy them all.
-                </p>
-              </article>
-              <article>
-                <h3>Trucks & Commercial Vehicles</h3>
-                <p>
-                  Light trucks, medium trucks, and commercial vehicles. Fleet
-                  vehicles and bulk removals welcome.
-                </p>
-              </article>
+            <div className="area-grid">
+              {vehicleTypes.map((type) => (
+                <Link
+                  key={type.slug}
+                  className="area-card"
+                  href={`/vehicles-we-buy/${type.slug}`}
+                >
+                  <h3>{type.title}</h3>
+                  <p>{type.shortDesc}</p>
+                  <span className="area-link">Learn more</span>
+                </Link>
+              ))}
             </div>
           </div>
         </section>
